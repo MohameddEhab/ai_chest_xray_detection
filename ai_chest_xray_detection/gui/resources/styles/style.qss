@@ -1,0 +1,146 @@
+/* src/gui/resources/styles/style.qss */
+QMainWindow {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+QLabel {
+    color: #2c3e50;
+    font-size: 10pt;
+    font-weight: normal;
+}
+
+QLabel[title="true"] {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #2c3e50;
+    padding: 10px;
+}
+
+QGroupBox {
+    font-weight: 600;
+    font-size: 11pt;
+    color: #34495e;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-top: 1.5ex;
+    padding-top: 15px;
+    background-color: #fafafa;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 12px;
+    background-color: #fafafa;
+    color: #34495e;
+}
+
+QPushButton {
+    background-color: #3498db;
+    border: none;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 11pt;
+    min-width: 140px;
+}
+
+QPushButton:hover {
+    background-color: #2980b9;
+}
+
+QPushButton:pressed {
+    background-color: #21618c;
+}
+
+QPushButton:disabled {
+    background-color: #ecf0f1;
+    color: #bdc3c7;
+    border: 1px solid #e0e0e0;
+}
+
+QPushButton#analyze_btn {
+    background-color: #27ae60;
+}
+
+QPushButton#analyze_btn:hover {
+    background-color: #229954;
+}
+
+QPushButton#analyze_btn:pressed {
+    background-color: #1e8449;
+}
+
+QPushButton#analyze_btn:disabled {
+    background-color: #d5f4e6;
+    color: #7dcea0;
+    border: 1px solid #a3e4d7;
+}
+
+QPushButton#report_btn {
+    background-color: #8e44ad;
+}
+
+QPushButton#report_btn:hover {
+    background-color: #7d3c98;
+}
+
+QPushButton#report_btn:pressed {
+    background-color: #6c3483;
+}
+
+QPushButton#report_btn:disabled {
+    background-color: #e8daef;
+    color: #bb8fce;
+    border: 1px solid #d2b4de;
+}
+
+QPushButton#upload_btn {
+    background-color: #3498db;
+}
+
+QPushButton#upload_btn:hover {
+    background-color: #2980b9;
+}
+
+QPushButton#upload_btn:pressed {
+    background-color: #21618c;
+}
+
+QGroupBox#display_group {
+    background-color: #ffffff;
+    border: 2px dashed #bdc3c7;
+}
+
+QLabel#image_label {
+    background-color: #ffffff;
+    border: none;
+    color: #95a5a6;
+    font-style: italic;
+    padding: 20px;
+}
+
+QGroupBox#results_group {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+}
+
+QLabel#result_label {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 20px;
+    color: #2c3e50;
+    font-size: 11pt;
+    line-height: 1.5;
+}
+
+QStatusBar {
+    background-color: #ecf0f1;
+    color: #7f8c8d;
+    padding: 6px;
+    font-size: 9pt;
+    border-top: 1px solid #e0e0e0;
+}
